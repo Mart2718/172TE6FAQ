@@ -171,6 +171,24 @@
         "faq-5",
         "faq-13"
       ]
+    },
+    {
+      "id": "vid-7",
+      "title": "Find the Distance Between a Lighthouse and Ship Given the Angle of Depression",
+      "url": "https://youtu.be/ErhYnkcxTbw",
+      "description": "Finds the distance from a lighthouse to a ship using the angle of depression, placing the angle correctly in a right triangle.",
+      "category": "right-triangle-apps",
+      "relatedFaqs": [
+        "faq-6"
+      ]
+    },
+    {
+      "id": "vid-8",
+      "title": "Ex: Law of Sines to Determine a Height of a Building Given Two Angles of Elevation",
+      "url": "https://youtu.be/_IRZx8NZ4NU",
+      "description": "Uses two angles of elevation and the distance between the observers to form an ASA triangle, then the Law of Sines to find a building's height.",
+      "category": "law-apps",
+      "relatedFaqs": []
     }
   ],
   "apps": [],
